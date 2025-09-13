@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adaptive Learning Platform</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+  <script src="firebase-config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🎓 AI-POWERED Adaptive Learning Platform</h1>
+  </header>
+
+  <main>
+    <section id="auth-section">
+      <h2>🔐 Login or Sign Up</h2>
+      <input type="email" id="email" placeholder="Email" />
+      <input type="password" id="password" placeholder="Password" />
+      <button onclick="login()">Login</button>
+      <button onclick="signup()">Sign Up</button>
+      <p id="auth-status"></p>
+    </section>
+
+    <section id="quiz-section" style="display:none;">
+      <h2>📊 Quiz Time</h2>
+      <div id="question-box"></div>
+      <div id="options-box"></div>
+      <button id="next-btn">Next Question</button>
+    </section>
+
+    <section id="progress-section" style="display:none;">
+      <h2>📈 Your Progress</h2>
+      <p id="progress-summary">Answer questions to see your progress!</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Adaptive Learning Inc.
+  </footer>
+</body>
+</html>
